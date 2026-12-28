@@ -6,7 +6,7 @@ def garden_operations(operation_number: int) -> None:
     elif operation_number == 2:
         open("/non/existent/file")
     elif operation_number == 3:
-        "5" + 5  # type: ignore[operator]
+        "5" + 5
     else:
         print("Operation completed successfully")
 
